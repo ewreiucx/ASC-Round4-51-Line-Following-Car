@@ -1,0 +1,17 @@
+# 参考程序代码不提交
+/参考程序代码/
+
+# VSCode 编辑器配置
+.vscode/
+
+# Keil 编译产物与用户配置
+*.obj
+*.lst
+*.LST
+*.m51
+*.lnp
+*.uvgui.*
+*.uvopt
+*.build_log.htm
+/程序代码/Listings/
+/程序代码/Objects/
